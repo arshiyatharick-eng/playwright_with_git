@@ -1,0 +1,7 @@
+{
+    "LaunchURL":"https://ecommerce-playground.lambdatest.io/index.php?route=account/login",
+    "user1":{
+        "email":"aaa@yyy.com",
+        "password":"Zaina#786"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "launchURL":"https://ecommerce-playground.lambdatest.io/index.php?route=account/register",
+    "user1":{
+        "firstName":"Noorul",
+        "lastName":"Arsiya",
+        "email":"abc@test.com",
+        "telephone":"1234567890",
+        "password":"Zain#786",
+        "confirmPassword":"Zain#786"
+
+
+    }
+}
